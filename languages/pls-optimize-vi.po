@@ -1,0 +1,1223 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: PLS Optimize Performance 1.3.4\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-02-08 12:00+0000\n"
+"PO-Revision-Date: 2026-02-08 12:00+0700\n"
+"Last-Translator: Admin <admin@example.com>\n"
+"Language-Team: Vietnamese\n"
+"Language: vi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.0\n"
+"X-Poedit-Basepath: ..\n"
+"X-Poedit-KeywordsList: __;_e;_x:1,2c;_ex:1,2c;_n:1,2;_nx:1,2,4c;_n_noop:1,2;_nx_noop:1,2,3c;esc_attr__;esc_html__;esc_attr_e;esc_html_e;esc_attr_x:1,2c;esc_html_x:1,2c\n"
+"X-Poedit-SearchPath-0: .\n"
+
+#: inc/admin/views/main-page.php:15
+msgid "Comprehensive WordPress Speed Optimization Plugin"
+msgstr "Plugin Tối ưu hóa Tốc độ WordPress Toàn diện"
+
+#: inc/admin/views/main-page.php:21
+msgid "Clear Cache"
+msgstr "Xóa Cache"
+
+#: inc/admin/views/main-page.php:24
+msgid "Back to Dashboard"
+msgstr "Quay lại Bảng tin"
+
+#: inc/admin/views/main-page.php:37
+#: inc/admin/views/main-page.php:79
+msgid "Core Tweaks"
+msgstr "Tối ưu Core"
+
+#: inc/admin/views/main-page.php:40
+#: inc/admin/dashboard/views/modules-grid.php:12
+msgid "Frontend"
+msgstr "Giao diện"
+
+#: inc/admin/views/main-page.php:85
+msgid "Frontend Optimization"
+msgstr "Tối ưu Giao diện"
+
+#: inc/admin/views/main-page.php:43
+#: inc/admin/dashboard/views/modules-grid.php:18
+msgid "Media"
+msgstr "Media"
+
+#: inc/admin/views/main-page.php:91
+msgid "Media Optimization"
+msgstr "Tối ưu Media"
+
+#: inc/admin/class-pls-admin.php:407
+msgid "Core"
+msgstr "Core"
+
+#: inc/admin/class-pls-admin.php:408
+msgid "Theme"
+msgstr "Giao diện"
+
+#: inc/modules/class-module-frontend.php:230
+msgid "DOM"
+msgstr "DOM"
+
+#: inc/modules/class-module-frontend.php:231
+msgid "Depth"
+msgstr "Độ sâu"
+
+#: inc/admin/views/main-page.php:46
+msgid "Adv. Media"
+msgstr "Media Nâng cao"
+
+#: inc/admin/views/main-page.php:97
+msgid "Advanced Media"
+msgstr "Tối ưu Media Nâng cao"
+
+#: inc/admin/views/main-page.php:49
+msgid "Cache & CSS"
+msgstr "Cache & CSS"
+
+#: inc/admin/views/main-page.php:103
+msgid "Cache & Critical CSS"
+msgstr "Cache & Critical CSS"
+
+#: inc/admin/views/main-page.php:52
+msgid "DB & Server"
+msgstr "DB & Máy chủ"
+
+#: inc/admin/views/main-page.php:109
+msgid "Database & Editor"
+msgstr "Cơ sở dữ liệu & Trình soạn thảo"
+
+#: inc/admin/views/main-page.php:55
+msgid "Security"
+msgstr "Bảo mật"
+
+#: inc/admin/views/main-page.php:115
+msgid "Security Hardening"
+msgstr "Tăng cường Bảo mật"
+
+#: inc/admin/views/main-page.php:58
+#: inc/admin/dashboard/views/modules-grid.php:30
+msgid "Analytics"
+msgstr "Phân tích"
+
+#: inc/admin/views/main-page.php:121
+msgid "Local Analytics"
+msgstr "Phân tích Cục bộ"
+
+#: inc/admin/views/main-page.php:122
+msgid "Statistics are collected automatically. View them on the Dashboard."
+msgstr "Thống kê được thu thập tự động. Xem chi tiết trên Bảng tin."
+
+#: inc/admin/views/main-page.php:61
+#: inc/admin/views/main-page.php:128
+msgid "Asset Manager"
+msgstr "Quản lý Asset"
+
+#: inc/admin/views/main-page.php:64
+msgid "WooCommerce"
+msgstr "WooCommerce"
+
+#: inc/admin/views/main-page.php:134
+msgid "WooCommerce Optimization"
+msgstr "Tối ưu WooCommerce"
+
+#: inc/admin/views/main-page.php:67
+msgid "Image Optimizer"
+msgstr "Tối ưu ảnh"
+
+#: inc/admin/views/main-page.php:140
+msgid "Image Optimizer (WebP & Resize)"
+msgstr "Tối ưu hình ảnh (WebP & Resize)"
+
+#: inc/admin/views/main-page.php:70
+#: inc/admin/views/main-page.php:146
+msgid "System Tools"
+msgstr "Công cụ Hệ thống"
+
+#: inc/admin/views/main-page.php:73
+#: inc/admin/views/main-page.php:158
+msgid "Changelog"
+msgstr "Nhật ký thay đổi"
+
+#: inc/admin/views/main-page.php:146
+msgid "System Health & Tools"
+msgstr "Sức khỏe Hệ thống & Công cụ"
+
+#: inc/admin/views/main-page.php:149
+msgid "Self-Check Tool"
+msgstr "Công cụ Tự kiểm tra"
+
+#: inc/admin/views/main-page.php:150
+msgid "Run a quick diagnostic to ensure everything is configured correctly."
+msgstr "Chạy chẩn đoán nhanh để đảm bảo mọi thứ được cấu hình chính xác."
+
+#: inc/admin/views/main-page.php:152
+msgid "Run Health Check"
+msgstr "Kiểm tra Sức khỏe"
+
+#: inc/admin/views/main-page.php:163
+msgid "Save Changes"
+msgstr "Lưu thay đổi"
+
+#: inc/modules/class-module-media-pro.php:134
+msgid "File not found"
+msgstr "Không tìm thấy tập tin"
+
+#: inc/modules/class-module-media-pro.php:144
+msgid "Resize: "
+msgstr "Thay đổi kích thước: "
+
+#: inc/modules/class-module-media-pro.php:174
+#, php-format
+msgid "%s sizes"
+msgstr "%s kích thước"
+
+#: inc/admin/views/media-pro.php:13
+msgid "Tool:"
+msgstr "Công cụ:"
+
+#: inc/admin/views/media-pro.php:17
+msgid "Supported"
+msgstr "Được hỗ trợ"
+
+#: inc/admin/views/media-pro.php:17
+msgid "Missing"
+msgstr "Thiếu"
+
+#: inc/admin/views/media-pro.php:24
+msgid "Quality:"
+msgstr "Chất lượng:"
+
+#: inc/admin/views/media-pro.php:28
+msgid "Resize:"
+msgstr "Resize:"
+
+#: inc/admin/views/media-pro.php:40
+msgid "All Images"
+msgstr "Tất cả ảnh"
+
+#: inc/admin/views/media-pro.php:41
+msgid "Converted (WebP)"
+msgstr "Đã chuyển đổi (WebP)"
+
+#: inc/admin/views/media-pro.php:42
+msgid "Not Converted"
+msgstr "Chưa chuyển đổi"
+
+#: inc/admin/views/media-pro.php:47
+msgid "All Status"
+msgstr "Mọi trạng thái"
+
+#: inc/admin/views/media-pro.php:48
+msgid "Attached"
+msgstr "Đã đính kèm"
+
+#: inc/admin/views/media-pro.php:49
+msgid "Unattached"
+msgstr "Chưa đính kèm"
+
+#: inc/admin/views/media-pro.php:54
+msgid "All Sizes"
+msgstr "Mọi kích thước"
+
+#: inc/admin/views/media-pro.php:55
+msgid "Large (>1MB)"
+msgstr "Lớn (>1MB)"
+
+#: inc/admin/views/media-pro.php:61
+#: inc/admin/views/main-page.php:79
+msgid "Scan Images"
+msgstr "Quét hình ảnh"
+
+#: inc/admin/views/media-pro.php:68
+msgid "Select All"
+msgstr "Chọn tất cả"
+
+#: inc/admin/views/media-pro.php:69
+msgid "0 selected"
+msgstr "0 đã chọn"
+
+#: inc/admin/views/media-pro.php:71
+msgid "Start Optimization"
+msgstr "Bắt đầu Tối ưu"
+
+#: inc/admin/views/media-pro.php:79
+msgid "Click \"Scan Images\" to start optimizing your library."
+msgstr "Nhấn \"Quét hình ảnh\" để bắt đầu tối ưu thư viện của bạn."
+
+#: inc/admin/views/media-pro.php:83
+msgid "Load More Images"
+msgstr "Tải thêm hình ảnh"
+
+#: inc/admin/views/media-pro.php:89
+msgid "Optimization Complete!"
+msgstr "Tối ưu hoàn tất!"
+
+#: inc/admin/views/media-pro.php:90
+msgid "Processed successfully."
+msgstr "Xử lý thành công."
+
+#: inc/admin/views/media-pro.php:92
+msgid "Stay Here"
+msgstr "Ở lại đây"
+
+#: inc/admin/views/media-pro.php:93
+msgid "Refresh Page"
+msgstr "Tải lại trang"
+
+#: inc/admin/views/main-page.php:155
+msgid "PHP Version"
+msgstr "Phiên bản PHP"
+
+#: inc/admin/views/main-page.php:156
+msgid "wp-config.php"
+msgstr "wp-config.php"
+
+#: inc/admin/views/main-page.php:156
+msgid "Writable (Should be Read-Only)"
+msgstr "Có thể ghi (Nên để Chỉ đọc)"
+
+#: inc/admin/views/main-page.php:157
+msgid "Analytics Table"
+msgstr "Bảng Thống kê"
+
+#: inc/admin/views/main-page.php:157
+msgid "Exists"
+msgstr "Tồn tại"
+
+#: inc/admin/views/main-page.php:158
+msgid "Object Cache"
+msgstr "Object Cache"
+
+#: inc/admin/views/main-page.php:158
+msgid "External (Redis/Memcached)"
+msgstr "Ngoài (Redis/Memcached)"
+
+#: inc/admin/class-pls-admin.php:185
+msgid "Lazyload Videos"
+msgstr "Lazyload Video (YouTube/Vimeo)"
+
+#: inc/admin/class-pls-admin.php:185
+msgid "Replace YouTube/Vimeo iframes with preview image (Click to play)."
+msgstr "Thay thế iframe YouTube/Vimeo bằng ảnh xem trước (Click để xem)."
+
+#: inc/admin/class-pls-admin.php:213
+msgid "Background CDN Rewrite"
+msgstr "CDN Rewrite cho Ảnh nền"
+
+#: inc/admin/class-pls-admin.php:213
+msgid "Rewrite CDN URLs for background images in CSS (Experimental)."
+msgstr "Rewrite URL CDN cho ảnh nền (background-image) trong CSS (Thử nghiệm)."
+
+#: inc/admin/class-pls-admin.php:214
+msgid "Adaptive Images (Srcset)"
+msgstr "Adaptive Images (Srcset)"
+
+#: inc/admin/class-pls-admin.php:214
+msgid "Serve smaller images for mobile devices automatically."
+msgstr "Tự động phục vụ ảnh nhỏ hơn cho thiết bị di động."
+
+#: inc/admin/class-pls-admin.php:215
+msgid "Adaptive WebP Delivery"
+msgstr "Phân phối WebP Thích ứng"
+
+#: inc/admin/class-pls-admin.php:215
+msgid "Use <picture> tag to serve WebP only to supported browsers."
+msgstr "Sử dụng thẻ <picture> để chỉ phục vụ WebP cho trình duyệt hỗ trợ."
+
+#: inc/admin/class-pls-admin.php:216
+msgid "Lossy Compression"
+msgstr "Nén Lossy (Giảm chất lượng)"
+
+#: inc/admin/class-pls-admin.php:216
+msgid "Apply aggressive compression to images on upload (Quality 60%)."
+msgstr "Nén ảnh mạnh tay khi tải lên (Chất lượng 60%)."
+
+#: inc/admin/class-pls-admin.php:220
+msgid "Preload Custom Fonts"
+msgstr "Preload Font Tùy chỉnh"
+
+#: inc/admin/class-pls-admin.php:220
+msgid "Enter font URLs to preload (e.g. /wp-content/themes/flatsome/assets/css/icons/fl-icons.woff2). One per line."
+msgstr "Nhập URL font cần tải trước (ví dụ: /wp-content/themes/flatsome/assets/css/icons/fl-icons.woff2). Mỗi dòng một link."
+
+#: inc/admin/class-pls-admin.php:222
+msgid "Optimize LCP Image (Auto)"
+msgstr "Tối ưu ảnh LCP (Tự động)"
+
+#: inc/admin/class-pls-admin.php:222
+msgid "Auto add fetchpriority=\"high\" to the first image in content."
+msgstr "Tự động thêm fetchpriority=\"high\" cho ảnh đầu tiên trong nội dung bài viết."
+
+#: inc/admin/class-pls-admin.php:223
+msgid "Custom LCP Selector"
+msgstr "Selector ảnh LCP tùy chỉnh"
+
+#: inc/admin/class-pls-admin.php:223
+msgid "CSS Selector for LCP Image (e.g. .custom-logo, #hero-img). Overrides auto detection."
+msgstr "CSS Selector cho ảnh LCP (ví dụ: .custom-logo, #hero-img). Ưu tiên hơn tự động dò tìm."
+
+#: inc/admin/class-pls-admin.php:225
+msgid "Add Browser Cache Rules"
+msgstr "Thêm quy tắc Browser Cache"
+
+#: inc/admin/class-pls-admin.php:225
+msgid "Add efficient cache rules (Expires/Cache-Control) to .htaccess."
+msgstr "Thêm quy tắc cache (Expires/Cache-Control) vào .htaccess để tăng tốc độ tải lại trang."
+
+#: inc/admin/views/db-management.php:17
+msgid "Post Revisions"
+msgstr "Bản lưu nháp"
+
+#: inc/admin/views/db-management.php:17
+msgid "Old post drafts"
+msgstr "Các bản nháp cũ"
+
+#: inc/admin/views/db-management.php:25
+msgid "Auto Drafts"
+msgstr "Bản nháp tự động"
+
+#: inc/admin/views/db-management.php:25
+msgid "Auto drafts trash"
+msgstr "Rác bản nháp tự động"
+
+#: inc/admin/views/db-management.php:33
+msgid "Trashed Comments"
+msgstr "Bình luận rác"
+
+#: inc/admin/views/db-management.php:33
+msgid "Trashed comments"
+msgstr "Bình luận đã xóa"
+
+#: inc/admin/views/db-management.php:41
+msgid "Spam Comments"
+msgstr "Bình luận Spam"
+
+#: inc/admin/views/db-management.php:41
+msgid "Spam comments"
+msgstr "Các bình luận spam"
+
+#: inc/admin/views/db-management.php:49
+msgid "Pending Comments"
+msgstr "Bình luận chờ duyệt"
+
+#: inc/admin/views/db-management.php:49
+msgid "Unapproved comments"
+msgstr "Các bình luận chưa được duyệt"
+
+#: inc/admin/views/db-management.php:49
+msgid "Trashed Posts"
+msgstr "Thùng rác bài viết"
+
+#: inc/admin/views/db-management.php:49
+msgid "Posts in trash"
+msgstr "Bài viết/Trang trong thùng rác"
+
+#: inc/admin/views/db-management.php:57
+msgid "Transients"
+msgstr "Transients (Bộ nhớ đệm tạm)"
+
+#: inc/admin/views/db-management.php:57
+msgid "Expired transients"
+msgstr "Transients hết hạn"
+
+#: inc/admin/views/db-management.php:49
+msgid "Optimize Tables"
+msgstr "Tối ưu bảng DB"
+
+#: inc/admin/views/db-management.php:49
+msgid "Data overhead (defragmentation)"
+msgstr "Dữ liệu thừa (chống phân mảnh)"
+
+#: inc/admin/views/db-management.php:10
+msgid "Cleanup Task"
+msgstr "Tác vụ dọn dẹp"
+
+#: inc/admin/views/db-management.php:11
+msgid "Status / Count"
+msgstr "Trạng thái / Số lượng"
+
+#: inc/admin/views/db-management.php:12
+msgid "Actions"
+msgstr "Hành động"
+
+#: inc/admin/views/db-management.php:18
+msgid "Unknown"
+msgstr "Chưa rõ"
+
+#: inc/admin/views/db-management.php:20
+msgid "Scan"
+msgstr "Quét"
+
+#: inc/admin/views/db-management.php:21
+msgid "Clean"
+msgstr "Dọn dẹp"
+
+#: inc/admin/views/db-management.php:53
+msgid "Run Optimize"
+msgstr "Chạy tối ưu"
+
+#: inc/admin/class-pls-admin.php:196
+msgid "Auto Font-Display: Swap"
+msgstr "Tự động Font-Display: Swap"
+
+#: inc/admin/class-pls-admin.php:196
+msgid "Automatically inject font-display: swap into all @font-face declarations."
+msgstr "Tự động chèn font-display: swap vào tất cả các khai báo @font-face."
+
+#: inc/admin/class-pls-admin.php:200
+msgid "Delay JS Exclusions"
+msgstr "Loại trừ trì hoãn JS"
+
+#: inc/admin/class-pls-admin.php:200
+msgid "Enter JS keywords to EXCLUDE from delay (one per line)."
+msgstr "Nhập các từ khóa JS cần LOẠI TRỪ khỏi việc trì hoãn (mỗi dòng một từ)."
+
+#: inc/admin/class-pls-admin.php:201
+msgid "Preload Featured Image"
+msgstr "Tải trước Ảnh đại diện"
+
+#: inc/admin/class-pls-admin.php:201
+msgid "Preload featured images to improve LCP score."
+msgstr "Tải trước ảnh đại diện để cải thiện chỉ số LCP."
+
+#: inc/admin/class-pls-admin.php:204
+msgid "Preload Specific Images"
+msgstr "Tải trước các ảnh cụ thể"
+
+#: inc/admin/class-pls-admin.php:204
+msgid "Enter image URLs to preload (Logo, Banner...). One per line."
+msgstr "Nhập URL ảnh cần tải trước (Logo, Banner...). Mỗi dòng một link."
+
+#: inc/admin/class-pls-admin.php:205
+msgid "Instant Page"
+msgstr "Trang tức thì (Instant Page)"
+
+#: inc/admin/class-pls-admin.php:205
+msgid "Preload page content on hover for instant navigation."
+msgstr "Tải trước nội dung trang khi di chuột qua để chuyển trang tức thì."
+
+#: inc/admin/class-pls-admin.php:206
+msgid "Localize Google Fonts"
+msgstr "Lưu Google Fonts cục bộ"
+
+#: inc/admin/class-pls-admin.php:206
+msgid "Localize Google Fonts for speed and GDPR compliance."
+msgstr "Lưu Google Fonts về máy chủ để tăng tốc và tuân thủ GDPR."
+
+#: inc/admin/class-pls-admin.php:207
+msgid "Auto Variable Fonts"
+msgstr "Tự động Font biến thể (Variable Fonts)"
+
+#: inc/admin/class-pls-admin.php:207
+msgid "Automatically upgrade Google Fonts to Variable versions (Google Fonts v2) to reduce requests."
+msgstr "Tự động nâng cấp Google Fonts lên phiên bản Variable (Google Fonts v2) để giảm số lượng yêu cầu."
+
+#: inc/admin/class-pls-admin.php:208
+msgid "Localize External Scripts"
+msgstr "Lưu Script ngoại vi cục bộ"
+
+#: inc/admin/class-pls-admin.php:208
+msgid "Enter external script URLs to localize (one per line)."
+msgstr "Nhập URL script bên ngoài để lưu cục bộ (mỗi dòng một link)."
+
+#: inc/admin/class-pls-admin.php:211
+msgid "Update Local Scripts"
+msgstr "Cập nhật Script cục bộ"
+
+#: inc/admin/class-pls-admin.php:216
+msgid "Smart YouTube Placeholder"
+msgstr "Ảnh thay thế YouTube thông minh"
+
+#: inc/admin/class-pls-admin.php:216
+msgid "Replace YouTube iframe with static image (Huge speed boost)."
+msgstr "Thay thế iframe YouTube bằng ảnh tĩnh (Tăng tốc cực mạnh)."
+
+#: inc/admin/class-pls-admin.php:217
+msgid "Speculation Rules (Prerender)"
+msgstr "Quy tắc dự đoán (Prerender)"
+
+#: inc/admin/class-pls-admin.php:217
+msgid "Enable modern Speculation Rules API for near-instant page prerendering (Chrome 121+)."
+msgstr "Bật Speculation Rules API hiện đại để render trước trang gần như tức thì (Chrome 121+)."
+
+#: inc/admin/class-pls-admin.php:218
+msgid "JS Priority Loading"
+msgstr "Tải ưu tiên JS"
+
+#: inc/admin/class-pls-admin.php:218
+msgid "Enable 2-Phase JS loading (Essential vs Background) to improve INP."
+msgstr "Bật tải JS 2 giai đoạn (Thiết yếu vs Nền) để cải thiện chỉ số INP."
+
+#: inc/admin/class-pls-admin.php:219
+msgid "JS Essential Keywords"
+msgstr "Từ khóa JS thiết yếu"
+
+#: inc/admin/class-pls-admin.php:219
+msgid "Enter script handles or keywords for Phase 1 (Essential) execution (one per line)."
+msgstr "Nhập script handle hoặc từ khóa cho thực thi Giai đoạn 1 (Thiết yếu) (mỗi dòng một từ)."
+
+#: inc/admin/class-pls-admin.php:220
+msgid "REST API Cache"
+msgstr "Cache REST API"
+
+#: inc/admin/class-pls-admin.php:220
+msgid "Enable caching for high-frequency REST API endpoints."
+msgstr "Bật bộ nhớ đệm cho các endpoint REST API có tần suất cao."
+
+#: inc/admin/class-pls-admin.php:221
+msgid "Cache Endpoints"
+msgstr "Endpoint cần Cache"
+
+#: inc/admin/class-pls-admin.php:221
+msgid "Enter REST API endpoints to cache (e.g. /wp/v2/posts, one per line)."
+msgstr "Nhập các endpoint REST API cần cache (ví dụ: /wp/v2/posts, mỗi dòng một cái)."
+
+#: inc/admin/class-pls-admin.php:222
+msgid "Load Scripts Async"
+msgstr "Tải Script bất đồng bộ (Async)"
+
+#: inc/admin/class-pls-admin.php:222
+msgid "Load non-critical scripts asynchronously (Beta)."
+msgstr "Tải các script không thiết yếu một cách bất đồng bộ (Beta)."
+
+#: inc/admin/class-pls-admin.php:226
+msgid "Enable Disk Page Cache"
+msgstr "Bật Cache trang trên đĩa"
+
+#: inc/admin/class-pls-admin.php:226
+msgid "Cache pages to HTML files for lightning fast delivery (TTFB < 200ms)."
+msgstr "Lưu trang thành file HTML tĩnh để phản hồi siêu tốc (TTFB < 200ms)."
+
+#: inc/admin/class-pls-admin.php:227
+msgid "Enable Fragment Cache"
+msgstr "Bật Fragment Cache"
+
+#: inc/admin/class-pls-admin.php:227
+msgid "Cache specific HTML blocks (Menu, Sidebar) into files for high-dynamic sites."
+msgstr "Lưu các khối HTML cụ thể (Menu, Sidebar) vào file cho các trang web động."
+
+#: inc/admin/class-pls-admin.php:228
+msgid "Object Cache Bridge"
+msgstr "Cầu nối Object Cache"
+
+#: inc/admin/class-pls-admin.php:228
+msgid "File-based Object Cache simulation for hosting without Redis/Memcached."
+msgstr "Mô phỏng Object Cache dựa trên file cho host không có Redis/Memcached."
+
+#: inc/admin/class-pls-admin.php:233
+msgid "Clear Page Cache"
+msgstr "Xóa Cache trang"
+
+#: inc/admin/class-pls-admin.php:239
+msgid "Remove Query Strings"
+msgstr "Xóa chuỗi truy vấn (Query Strings)"
+
+#: inc/admin/class-pls-admin.php:239
+msgid "Remove ?ver= from CSS/JS to improve caching."
+msgstr "Xóa ?ver= khỏi CSS/JS để cải thiện khả năng lưu bộ nhớ đệm."
+
+#: inc/admin/class-pls-admin.php:240
+msgid "Generate Critical CSS"
+msgstr "Tạo CSS quan trọng (Critical CSS)"
+
+#: inc/admin/class-pls-admin.php:240
+msgid "Enable Critical CSS features (Inline & Async)."
+msgstr "Bật các tính năng CSS quan trọng (Chèn trực tiếp & Bất đồng bộ)."
+
+#: inc/admin/class-pls-admin.php:241
+msgid "Async CSS Handles"
+msgstr "Handle CSS bất đồng bộ"
+
+#: inc/admin/class-pls-admin.php:241
+msgid "Enter CSS handles to load asynchronously (e.g. flatsome-main, contact-form-7). Leave empty to Async ALL (Risky!)."
+msgstr "Nhập CSS handle để tải bất đồng bộ (ví dụ: flatsome-main). Để trống để Async TẤT CẢ (Rủi ro!)."
+
+#: inc/admin/class-pls-admin.php:242
+msgid "Custom Critical CSS"
+msgstr "CSS quan trọng tùy chỉnh"
+
+#: inc/admin/class-pls-admin.php:242
+msgid "Enter custom CSS to inline in header."
+msgstr "Nhập CSS tùy chỉnh để chèn trực tiếp vào thẻ header."
+
+#: inc/admin/class-pls-admin.php:247
+msgid "AVIF on Upload"
+msgstr "AVIF khi tải lên"
+
+#: inc/admin/class-pls-admin.php:247
+msgid "Automatically create AVIF version on upload (Requires PHP 8.1+ & GD with AVIF support)."
+msgstr "Tự động tạo phiên bản AVIF khi tải lên (Yêu cầu PHP 8.1+ & thư viện GD hỗ trợ AVIF)."
+
+#: inc/admin/class-pls-admin.php:249
+msgid "Auto Image Dimensions"
+msgstr "Tự động kích thước ảnh"
+
+#: inc/admin/class-pls-admin.php:249
+msgid "Automatically add width/height to images to avoid CLS."
+msgstr "Tự động thêm width/height cho ảnh để tránh lỗi CLS."
+
+#: inc/admin/class-pls-admin.php:258
+msgid "Manual Database Cleanup"
+msgstr "Dọn dẹp Database thủ công"
+
+#: inc/admin/class-pls-admin.php:266
+msgid "Weekly Database Cleanup"
+msgstr "Dọn dẹp Database hàng tuần"
+
+#: inc/admin/class-pls-admin.php:266
+msgid "Automatically clean database trash (transients, spam...) weekly."
+msgstr "Tự động dọn rác database (transients, spam...) hàng tuần."
+
+#: inc/admin/class-pls-admin.php:274
+msgid "Visual Asset Manager"
+msgstr "Quản lý Asset trực quan"
+
+#: inc/admin/class-pls-admin.php:283
+msgid "DOM Smart Strip"
+msgstr "Loại bỏ DOM thông minh"
+
+#: inc/admin/class-pls-admin.php:283
+msgid "Automatically strip redundant wrapper divs and empty containers to reduce DOM size."
+msgstr "Tự động loại bỏ các thẻ div bao quanh thừa và các container trống để giảm kích thước DOM."
+
+#: inc/admin/class-pls-admin.php:284
+msgid "DOM Heatmap Monitor"
+msgstr "Giám sát bản đồ nhiệt DOM"
+
+#: inc/admin/class-pls-admin.php:284
+msgid "Show DOM size & depth in Admin Bar with section-by-section node counting."
+msgstr "Hiển thị kích thước & độ sâu DOM trên Admin Bar với bộ đếm node theo từng phần."
+
+#: inc/admin/class-pls-admin.php:289
+msgid "Auto Fix Missing Alt"
+msgstr "Tự động sửa lỗi thiếu thẻ Alt"
+
+#: inc/admin/class-pls-admin.php:289
+msgid "Automatically add missing Alt tags based on post title."
+msgstr "Tự động thêm các thẻ Alt bị thiếu dựa trên tiêu đề bài viết."
+
+#: inc/admin/class-pls-admin.php:290
+msgid "CDN Rewrite URL"
+msgstr "URL Rewrite CDN"
+
+#: inc/admin/class-pls-admin.php:290
+msgid "Enter CDN URL to replace (e.g. https://cdn.example.com). Leave empty to disable."
+msgstr "Nhập URL CDN để thay thế (ví dụ: https://cdn.example.com). Để trống để tắt."
+
+#: inc/admin/class-pls-admin.php:295
+msgid "Automated Srcset Pro"
+msgstr "Tự động Srcset chuyên nghiệp"
+
+#: inc/admin/class-pls-admin.php:295
+msgid "Automatically optimize srcset and sizes attributes based on actual layout width."
+msgstr "Tự động tối ưu hóa các thuộc tính srcset và sizes dựa trên chiều rộng bố cục thực tế."
+
+#: inc/admin/class-pls-admin.php:304
+msgid "PHP Error Monitor"
+msgstr "Giám sát lỗi PHP"
+
+#: inc/admin/class-pls-admin.php:304
+msgid "Alert when PHP errors occur in log file."
+msgstr "Cảnh báo khi có lỗi PHP xảy ra trong tệp log."
+
+#: inc/admin/class-pls-admin.php:305
+msgid "Flush Object Cache Button"
+msgstr "Nút xóa Object Cache"
+
+#: inc/admin/class-pls-admin.php:305
+msgid "Add Flush Object Cache button to Admin Bar."
+msgstr "Thêm nút xóa nhanh Object Cache vào Admin Bar."
+
+#: inc/admin/class-pls-admin.php:306
+msgid "Disable Self Pingbacks"
+msgstr "Tắt Self Pingbacks"
+
+#: inc/admin/class-pls-admin.php:306
+msgid "Disable self-pingbacks for internal links."
+msgstr "Tắt thông báo pingback tự động cho các liên kết nội bộ."
+
+#: inc/admin/class-pls-admin.php:307
+msgid "Limit Search to Posts"
+msgstr "Giới hạn tìm kiếm trong Bài viết"
+
+#: inc/admin/class-pls-admin.php:307
+msgid "Limit search to Posts/Products only, ignore trash post types."
+msgstr "Chỉ tìm kiếm trong Bài viết/Sản phẩm, bỏ qua các loại nội dung rác."
+
+#: inc/admin/class-pls-admin.php:311
+msgid "Disable Cart Fragments"
+msgstr "Tắt Cart Fragments"
+
+#: inc/admin/class-pls-admin.php:311
+msgid "Disable cart fragments AJAX globally (Significant speed boost)."
+msgstr "Tắt AJAX cart fragments trên toàn trang (Tăng tốc đáng kể)."
+
+#: inc/admin/class-pls-admin.php:312
+msgid "Disable Woo Widgets"
+msgstr "Tắt Widget WooCommerce"
+
+#: inc/admin/class-pls-admin.php:312
+msgid "Disable WooCommerce Widgets if not used."
+msgstr "Tắt các Widget của WooCommerce nếu không sử dụng."
+
+#: inc/admin/class-pls-admin.php:334
+msgid "Clear All Cache Now"
+msgstr "Xóa toàn bộ Cache ngay"
+
+#: inc/admin/class-pls-admin.php:335
+msgid "Delete all cached HTML files."
+msgstr "Xóa tất cả các tệp HTML đã được cache."
+
+#: inc/admin/class-pls-admin.php:343
+msgid "Refresh Local Scripts Now"
+msgstr "Làm mới Script cục bộ ngay"
+
+#: inc/admin/class-pls-admin.php:75
+msgid "Apply this preset? Current settings will be overwritten."
+msgstr "Áp dụng cấu hình sẵn này? Các cài đặt hiện tại sẽ bị ghi đè."
+
+#: inc/admin/class-pls-admin.php:76
+msgid "Error applying preset"
+msgstr "Lỗi khi áp dụng cấu hình sẵn"
+
+#: inc/admin/class-pls-admin.php:77
+msgid "Scanning..."
+msgstr "Đang quét..."
+
+#: inc/admin/class-pls-admin.php:78
+msgid "Cleaning..."
+msgstr "Đang dọn dẹp..."
+
+#: inc/admin/class-pls-admin.php:79
+msgid "Cleaned! (0 items)"
+msgstr "Đã dọn dẹp! (0 mục)"
+
+#: inc/admin/class-pls-admin.php:80
+msgid "Are you sure you want to delete these items? This cannot be undone."
+msgstr "Bạn có chắc chắn muốn xóa các mục này không? Hành động này không thể hoàn tác."
+
+#: inc/admin/class-pls-admin.php:81
+msgid "Error!"
+msgstr "Lỗi!"
+
+#: inc/admin/class-pls-admin.php:82
+msgid "Server Error"
+msgstr "Lỗi máy chủ"
+
+
+#: inc/modules/class-module-frontend.php:976
+msgid "LCP learning disabled by guardrail"
+msgstr "Tính năng học LCP đã bị guardrail chặn."
+
+#: inc/modules/class-module-frontend.php:980
+#: inc/modules/class-module-analytics.php:93
+msgid "Invalid nonce"
+msgstr "Nonce không hợp lệ"
+
+#: inc/modules/class-module-frontend.php:992
+msgid "Missing required data"
+msgstr "Thiếu dữ liệu bắt buộc"
+
+#: inc/modules/class-module-frontend.php:996
+msgid "Invalid URL"
+msgstr "URL không hợp lệ"
+
+#: inc/modules/class-module-frontend.php:1000
+msgid "Invalid post"
+msgstr "Bài viết không hợp lệ"
+
+#: inc/modules/class-module-frontend.php:1008
+msgid "Too many LCP submissions. Please retry later."
+msgstr "Đã gửi LCP quá nhiều lần. Vui lòng thử lại sau."
+
+#: inc/modules/class-module-frontend.php:1258
+msgid "Forbidden"
+msgstr "Bị từ chối truy cập"
+
+#: inc/admin/class-pls-admin.php:524
+msgid "Potential conflict detected with active optimization plugins:"
+msgstr "Đã phát hiện xung đột tiềm ẩn với các plugin tối ưu đang hoạt động:"
+
+#: inc/admin/class-pls-admin.php:525
+msgid "Review compatibility details"
+msgstr "Xem chi tiết tương thích"
+
+#: inc/admin/views/main-page.php:85
+msgid "Search settings by name or description..."
+msgstr "Tìm cài đặt theo tên hoặc mô tả..."
+
+#: inc/admin/views/main-page.php:88
+msgid "No settings found for this search query."
+msgstr "Không tìm thấy cài đặt phù hợp với từ khóa tìm kiếm."
+
+#: inc/admin/views/main-page.php:95
+msgid "Potential Plugin Conflicts"
+msgstr "Xung đột plugin tiềm ẩn"
+
+#: inc/admin/views/main-page.php:96
+msgid "The plugins below may overlap with some optimization modules. Review before enabling overlapping settings."
+msgstr "Các plugin bên dưới có thể chồng lặp với một số module tối ưu. Hãy kiểm tra trước khi bật các cài đặt trùng lặp."
+
+#: inc/admin/views/main-page.php:101
+#: inc/admin/class-pls-admin.php:409
+msgid "Plugin"
+msgstr "Plugin"
+
+#: inc/admin/views/main-page.php:102
+msgid "Overlap Features"
+msgstr "Tính năng chồng lặp"
+
+#: inc/admin/views/main-page.php:103
+msgid "Severity"
+msgstr "Mức độ"
+
+#: inc/admin/views/main-page.php:104
+msgid "Recommendation"
+msgstr "Khuyến nghị"
+
+#: inc/admin/views/main-page.php:14
+msgid "What's New in v%s"
+msgstr "Điểm mới trong v%s"
+
+#: inc/admin/views/main-page.php:257
+msgid "Check <a href=\"%s\" target=\"_blank\" rel=\"noopener noreferrer\">pha.vn</a> for details."
+msgstr "Xem chi tiết tại <a href=\"%s\" target=\"_blank\" rel=\"noopener noreferrer\">pha.vn</a>."
+
+#: inc/admin/views/dashboard.php:61
+msgid "%s Items"
+msgstr "%s mục"
+
+
+#: inc/admin/class-pls-admin.php:189
+msgid "Vietnamese"
+msgstr "Tiếng Việt"
+
+#: inc/admin/class-pls-admin.php:190
+msgid "English"
+msgstr "Tiếng Anh"
+
+#: inc/admin/views/main-page.php:11
+msgid "Mascot"
+msgstr "Linh vật"
+
+#: inc/admin/views/main-page.php:14
+#, php-format
+msgid "PLS Optimize v%s"
+msgstr "PLS Optimize v%s"
+
+#: inc/admin/dashboard/views/main.php:10
+msgid "PLS Optimize Mascot"
+msgstr "Linh vật PLS Optimize"
+
+#: inc/admin/dashboard/views/main.php:47
+#, php-format
+msgid "PHP: %s"
+msgstr "PHP: %s"
+
+#: inc/admin/dashboard/views/main.php:48
+#, php-format
+msgid "Memory: %s"
+msgstr "Bộ nhớ: %s"
+
+#: inc/admin/dashboard/views/main.php:49
+#, php-format
+msgid "Server: %s"
+msgstr "Máy chủ: %s"
+
+#: inc/admin/views/settings-field.php:20
+msgid "https://cdn.example.com"
+msgstr "https://cdn.example.com"
+
+#: inc/admin/views/asset-manager.php:41
+msgid "JS"
+msgstr "JS"
+
+#: inc/admin/views/asset-manager.php:41
+msgid "CSS"
+msgstr "CSS"
+
+#: inc/admin/wizard/class-setup-wizard.php:47
+#: inc/admin/wizard/views/wrapper.php:5
+msgid "PLS Optimize Setup"
+msgstr "Thiết lập PLS Optimize"
+
+#: inc/admin/wizard/class-setup-wizard.php:97
+msgid "Permission denied"
+msgstr "Không có quyền truy cập"
+
+#: inc/admin/views/media-pro.php:13
+msgid "Imagick"
+msgstr "Imagick"
+
+#: inc/admin/views/media-pro.php:13
+msgid "GD Library"
+msgstr "Thư viện GD"
+
+#: inc/admin/views/media-pro.php:22
+msgid "WebP:"
+msgstr "WebP:"
+
+#: inc/admin/views/media-pro.php:26
+msgid "AVIF:"
+msgstr "AVIF:"
+
+#: inc/admin/views/media-pro.php:35
+msgid "WebP"
+msgstr "WebP"
+
+#: inc/admin/views/media-pro.php:36
+msgid "AVIF (Next-Gen)"
+msgstr "AVIF (Thế hệ mới)"
+
+#: inc/admin/views/analytics-page.php:53
+#, php-format
+msgid "%s/100 Health"
+msgstr "%s/100 sức khỏe"
+
+#: inc/modules/class-module-script-manager.php:54
+msgid "Settings saved! Reloading page..."
+msgstr "Đã lưu cài đặt! Đang tải lại trang..."
+
+#: inc/modules/class-module-script-manager.php:55
+msgid "Error saving settings."
+msgstr "Lỗi khi lưu cài đặt."
+
+#: inc/modules/class-module-script-manager.php:56
+msgid "Server error."
+msgstr "Lỗi máy chủ."
+
+#: inc/admin/dashboard/views/main.php:13
+#, php-format
+msgid "PLS Optimize Performance Pro v%s"
+msgstr "PLS Optimize Performance Pro v%s"
+
+#: inc/admin/dashboard/views/main.php:14
+msgid "Command Center - Performance optimization control center."
+msgstr "Command Center - Trung tâm điều khiển tối ưu hiệu suất."
+
+#: inc/admin/dashboard/views/main.php:18
+msgid "Homepage"
+msgstr "Trang chủ"
+
+#: inc/admin/dashboard/views/main.php:19
+msgid "Documentation"
+msgstr "Tài liệu"
+
+#: inc/admin/dashboard/views/main.php:42
+msgid "Health"
+msgstr "Sức khỏe"
+
+#: inc/admin/dashboard/views/main.php:46
+msgid "System Status"
+msgstr "Trạng thái hệ thống"
+
+#: inc/admin/dashboard/views/main.php:55
+msgid "Quick Actions"
+msgstr "Thao tác nhanh"
+
+#: inc/admin/dashboard/views/main.php:57
+msgid "Clear All Cache"
+msgstr "Xóa toàn bộ cache"
+
+#: inc/admin/dashboard/views/main.php:58
+msgid "Optimize Database"
+msgstr "Tối ưu cơ sở dữ liệu"
+
+#: inc/admin/dashboard/views/main.php:107
+msgid "Failed to clear logs"
+msgstr "Xóa log thất bại"
+
+#: inc/admin/dashboard/views/stats.php:6
+msgid "Rows Cleaned"
+msgstr "Dòng đã dọn dẹp"
+
+#: inc/admin/dashboard/views/stats.php:13
+msgid "Images Optimized"
+msgstr "Hình ảnh đã tối ưu"
+
+#: inc/admin/dashboard/views/stats.php:20
+msgid "Today's Views"
+msgstr "Lượt xem hôm nay"
+
+#: inc/admin/dashboard/views/modules-grid.php:7
+msgid "Emoji, Embeds, Heartbeat"
+msgstr "Emoji, Embeds, Heartbeat"
+
+#: inc/admin/dashboard/views/modules-grid.php:13
+msgid "Lazyload, Preload, Delay JS"
+msgstr "Lazyload, Preload, Delay JS"
+
+#: inc/admin/dashboard/views/modules-grid.php:19
+msgid "WebP, Resize, Dimensions"
+msgstr "WebP, Resize, Kích thước"
+
+#: inc/admin/dashboard/views/modules-grid.php:24
+msgid "Database"
+msgstr "Cơ sở dữ liệu"
+
+#: inc/admin/dashboard/views/modules-grid.php:25
+msgid "Cleaner, Revisions, Scheduler"
+msgstr "Dọn dẹp, Revisions, Lập lịch"
+
+#: inc/admin/dashboard/views/modules-grid.php:31
+msgid "Local tracking, Privacy-first"
+msgstr "Theo dõi cục bộ, ưu tiên riêng tư"
+
+#: inc/admin/dashboard/views/modules-grid.php:36
+msgid "Critical CSS"
+msgstr "Critical CSS"
+
+#: inc/admin/dashboard/views/modules-grid.php:37
+msgid "Eliminate Render-blocking"
+msgstr "Loại bỏ chặn render"
+
+#: inc/admin/dashboard/views/modules-grid.php:56
+msgid "Configure"
+msgstr "Cấu hình"
+
+#: inc/admin/wizard/views/wrapper.php:8
+msgid "1. Welcome"
+msgstr "1. Chào mừng"
+
+#: inc/admin/wizard/views/wrapper.php:9
+msgid "2. Server Check"
+msgstr "2. Kiểm tra server"
+
+#: inc/admin/wizard/views/wrapper.php:10
+msgid "3. Auto Optimize"
+msgstr "3. Tối ưu tự động"
+
+#: inc/admin/wizard/views/wrapper.php:11
+msgid "4. Finish"
+msgstr "4. Hoàn tất"
+
+#: inc/admin/wizard/views/wrapper.php:18
+msgid "Welcome to PLS Optimize! 🚀"
+msgstr "Chào mừng đến với PLS Optimize! 🚀"
+
+#: inc/admin/wizard/views/wrapper.php:19
+msgid "Our focused performance plugin helps your website run faster right away."
+msgstr "Plugin tối ưu hiệu suất tập trung của chúng tôi giúp website của bạn nhanh hơn ngay lập tức."
+
+#: inc/admin/wizard/views/wrapper.php:20
+msgid "It only takes 2 minutes to apply a recommended baseline configuration."
+msgstr "Chỉ mất 2 phút để áp dụng cấu hình nền tảng được khuyến nghị."
+
+#: inc/admin/wizard/views/wrapper.php:22
+msgid "Start Now"
+msgstr "Bắt đầu ngay"
+
+#: inc/admin/wizard/views/wrapper.php:28
+msgid "Server Health Check 🏥"
+msgstr "Kiểm tra sức khỏe server 🏥"
+
+#: inc/admin/wizard/views/wrapper.php:31
+msgid "PHP Version:"
+msgstr "Phiên bản PHP:"
+
+
+#: inc/admin/wizard/views/wrapper.php:35
+msgid "Memory Limit:"
+msgstr "Giới hạn bộ nhớ:"
+
+#: inc/admin/wizard/views/wrapper.php:39
+msgid "WebP Support:"
+msgstr "Hỗ trợ WebP:"
+
+#: inc/admin/wizard/views/wrapper.php:44
+#: inc/admin/wizard/views/wrapper.php:79
+msgid "Back"
+msgstr "Quay lại"
+
+#: inc/admin/wizard/views/wrapper.php:45
+msgid "Continue"
+msgstr "Tiếp tục"
+
+#: inc/admin/wizard/views/wrapper.php:51
+msgid "Automatic Optimization Setup ⚡"
+msgstr "Thiết lập tối ưu tự động ⚡"
+
+#: inc/admin/wizard/views/wrapper.php:52
+msgid "What type of website are you running?"
+msgstr "Website của bạn thuộc loại nào?"
+
+#: inc/admin/wizard/views/wrapper.php:57
+msgid "📝 Blog / News"
+msgstr "📝 Blog / Tin tức"
+
+#: inc/admin/wizard/views/wrapper.php:58
+msgid "Optimizes caching, image compression, and lazy loading."
+msgstr "Tối ưu caching, nén ảnh và lazy loading."
+
+#: inc/admin/wizard/views/wrapper.php:64
+msgid "🛒 WooCommerce Shop"
+msgstr "🛒 Cửa hàng WooCommerce"
+
+#: inc/admin/wizard/views/wrapper.php:65
+msgid "Optimizes cart fragments and redundant assets while preserving checkout stability."
+msgstr "Tối ưu cart fragments và asset dư thừa đồng thời giữ ổn định trang thanh toán."
+
+#: inc/admin/wizard/views/wrapper.php:70
+msgid "The following modules will be enabled:"
+msgstr "Các module sau sẽ được bật:"
+
+#: inc/admin/wizard/views/wrapper.php:80
+msgid "Apply Optimization"
+msgstr "Áp dụng tối ưu"
+
+#: inc/admin/wizard/views/wrapper.php:86
+msgid "All Set! 🎉"
+msgstr "Hoàn tất! 🎉"
+
+#: inc/admin/wizard/views/wrapper.php:87
+msgid "Your website now has a baseline performance optimization profile."
+msgstr "Website của bạn hiện đã có cấu hình tối ưu hiệu suất nền tảng."
+
+#: inc/admin/wizard/views/wrapper.php:88
+msgid "Open the Dashboard Command Center to monitor and fine-tune performance."
+msgstr "Mở Dashboard Command Center để theo dõi và tinh chỉnh hiệu suất."
+
+#: inc/admin/wizard/views/wrapper.php:90
+msgid "Go to Dashboard"
+msgstr "Đến Dashboard"
+
+#: inc/modules/class-module-analytics.php:75
+msgid "Home/Unknown"
+msgstr "Trang chủ/Không xác định"
+
+#: inc/modules/class-module-analytics.php:99
+msgid "Invalid ID"
+msgstr "ID không hợp lệ"
+
+
+#: inc/modules/class-module-media-pro.php:104
+msgid "(File Missing)"
+msgstr "(Thiếu tệp)"
+
+#: inc/modules/class-module-media-pro.php:127
+msgid "Nonce invalid"
+msgstr "Nonce không hợp lệ"
+
+#: inc/modules/class-module-media-pro.php:221
+msgid "Original Skipped"
+msgstr "Bỏ qua ảnh gốc"
+
+#: inc/modules/class-module-system.php:89
+msgid "Read-Only (Secure)"
+msgstr "Chỉ đọc (An toàn)"
+
+#: inc/modules/class-module-system.php:99
+msgid "Missing (Re-activate plugin)"
+msgstr "Thiếu (Kích hoạt lại plugin)"
+
+#: inc/modules/class-module-system.php:106
+msgid "Standard (File/None)"
+msgstr "Chuẩn (Tệp/Không có)"
+
+#: inc/admin/class-pls-admin.php:473
+msgid "Preset applied! Reloading..."
+msgstr "Đã áp dụng cấu hình! Đang tải lại..."

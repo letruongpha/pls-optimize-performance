@@ -1,0 +1,458 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: PLS Optimize Performance\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-01-31 12:00+0700\n"
+"PO-Revision-Date: 2026-01-31 12:00+0700\n"
+"Last-Translator: Pha Le Solution <admin@phalesolution.vn>\n"
+"Language-Team: English\n"
+"Language: en_US\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.0\n"
+"X-Domain: pls-optimize\n"
+
+msgid "Back to Dashboard"
+msgstr "Back to Dashboard"
+
+msgid "Clear Cache"
+msgstr "Clear Cache"
+
+msgid "Critical CSS"
+msgstr "Critical CSS"
+
+msgid "Eliminate Render-blocking"
+msgstr "Eliminate Render-blocking"
+
+msgid "Local Analytics"
+msgstr "Local Analytics"
+
+msgid "Local tracking, Privacy-first"
+msgstr "Local tracking, Privacy-first"
+
+msgid "Statistics are collected automatically. View them on the Dashboard."
+msgstr "Statistics are collected automatically. View them on the Dashboard."
+
+msgid "Orphan Meta"
+msgstr "Orphan Meta"
+
+msgid "Deep Clean"
+msgstr "Deep Clean"
+
+msgid "Setup Wizard"
+msgstr "Setup Wizard"
+
+msgid "Cache & CSS"
+msgstr "Cache & CSS"
+
+msgid "Adv. Media"
+msgstr "Adv. Media"
+
+msgid "Apply this preset? Current settings will be overwritten."
+msgstr "Apply this preset? Current settings will be overwritten."
+
+msgid "Error applying preset"
+msgstr "Error applying preset"
+
+msgid "LCP learning disabled by guardrail"
+msgstr "LCP learning disabled by guardrail"
+
+msgid "Invalid nonce"
+msgstr "Invalid nonce"
+
+msgid "Missing required data"
+msgstr "Missing required data"
+
+msgid "Invalid URL"
+msgstr "Invalid URL"
+
+msgid "Invalid post"
+msgstr "Invalid post"
+
+msgid "Too many LCP submissions. Please retry later."
+msgstr "Too many LCP submissions. Please retry later."
+
+msgid "Forbidden"
+msgstr "Forbidden"
+
+msgid "Potential conflict detected with active optimization plugins:"
+msgstr "Potential conflict detected with active optimization plugins:"
+
+msgid "Review compatibility details"
+msgstr "Review compatibility details"
+
+msgid "Search settings by name or description..."
+msgstr "Search settings by name or description..."
+
+msgid "No settings found for this search query."
+msgstr "No settings found for this search query."
+
+msgid "Potential Plugin Conflicts"
+msgstr "Potential Plugin Conflicts"
+
+msgid "The plugins below may overlap with some optimization modules. Review before enabling overlapping settings."
+msgstr "The plugins below may overlap with some optimization modules. Review before enabling overlapping settings."
+
+msgid "Plugin"
+msgstr "Plugin"
+
+msgid "Core"
+msgstr "Core"
+
+msgid "Theme"
+msgstr "Theme"
+
+msgid "DOM"
+msgstr "DOM"
+
+msgid "Depth"
+msgstr "Depth"
+
+msgid "Overlap Features"
+msgstr "Overlap Features"
+
+msgid "Severity"
+msgstr "Severity"
+
+msgid "Recommendation"
+msgstr "Recommendation"
+
+msgid "What's New in v%s"
+msgstr "What's New in v%s"
+
+msgid "Check <a href=\"%s\" target=\"_blank\" rel=\"noopener noreferrer\">pha.vn</a> for details."
+msgstr "Check <a href=\"%s\" target=\"_blank\" rel=\"noopener noreferrer\">pha.vn</a> for details."
+
+msgid "%s Items"
+msgstr "%s Items"
+
+msgid "Applying..."
+msgstr "Applying..."
+
+msgid "Error saving settings"
+msgstr "Error saving settings"
+
+msgid "Apply"
+msgstr "Apply"
+
+msgid " items"
+msgstr " items"
+
+msgid "Scan"
+msgstr "Scan"
+
+msgid "Cleaned!"
+msgstr "Cleaned!"
+
+msgid "Checking..."
+msgstr "Checking..."
+
+msgid "Error running checks"
+msgstr "Error running checks"
+
+msgid "Request failed"
+msgstr "Request failed"
+
+msgid "Run Health Check"
+msgstr "Run Health Check"
+
+msgid "No images found."
+msgstr "No images found."
+
+msgid "Unknown error"
+msgstr "Unknown error"
+
+msgid "Scan failed: %s"
+msgstr "Scan failed: %s"
+
+msgid "Scan request failed."
+msgstr "Scan request failed."
+
+msgid "Total: %d images"
+msgstr "Total: %d images"
+
+msgid "Original"
+msgstr "Original"
+
+msgid "WebP"
+msgstr "WebP"
+
+msgid "AVIF"
+msgstr "AVIF"
+
+msgid "Edit"
+msgstr "Edit"
+
+msgid " selected"
+msgstr " selected"
+
+msgid "Optimizing..."
+msgstr "Optimizing..."
+
+msgid "Error"
+msgstr "Error"
+
+msgid "This will clear the captured list. You need to visit your homepage to recapture. Continue?"
+msgstr "This will clear the captured list. You need to visit your homepage to recapture. Continue?"
+
+msgid "Database Cleaned"
+msgstr "Database Cleaned"
+
+msgid "Images Optimized"
+msgstr "Images Optimized"
+
+msgid "Scripts Blocked"
+msgstr "Scripts Blocked"
+
+msgid "WooCommerce Tweaks"
+msgstr "WooCommerce Tweaks"
+
+msgid "Cart Fragments Fix"
+msgstr "Cart Fragments Fix"
+
+msgid "Database Cleaner"
+msgstr "Database Cleaner"
+
+msgid "Media Optimization"
+msgstr "Media Optimization"
+
+msgid "Frontend Optimization"
+msgstr "Frontend Optimization"
+
+msgid "..."
+msgstr "..."
+
+msgid "PLS Optimize Setup"
+msgstr "PLS Optimize Setup"
+
+msgid "Permission denied"
+msgstr "Permission denied"
+
+msgid "Imagick"
+msgstr "Imagick"
+
+msgid "GD Library"
+msgstr "GD Library"
+
+msgid "WebP:"
+msgstr "WebP:"
+
+msgid "AVIF:"
+msgstr "AVIF:"
+
+msgid "AVIF (Next-Gen)"
+msgstr "AVIF (Next-Gen)"
+
+msgid "%s/100 Health"
+msgstr "%s/100 Health"
+
+msgid "Settings saved! Reloading page..."
+msgstr "Settings saved! Reloading page..."
+
+msgid "Error saving settings."
+msgstr "Error saving settings."
+
+msgid "Server error."
+msgstr "Server error."
+
+msgid "PLS Optimize Performance Pro v%s"
+msgstr "PLS Optimize Performance Pro v%s"
+
+msgid "Command Center - Performance optimization control center."
+msgstr "Command Center - Performance optimization control center."
+
+msgid "Homepage"
+msgstr "Homepage"
+
+msgid "Documentation"
+msgstr "Documentation"
+
+msgid "Health"
+msgstr "Health"
+
+msgid "System Status"
+msgstr "System Status"
+
+msgid "Quick Actions"
+msgstr "Quick Actions"
+
+msgid "Clear All Cache"
+msgstr "Clear All Cache"
+
+msgid "Optimize Database"
+msgstr "Optimize Database"
+
+msgid "Failed to clear logs"
+msgstr "Failed to clear logs"
+
+msgid "Rows Cleaned"
+msgstr "Rows Cleaned"
+
+msgid "Today's Views"
+msgstr "Today's Views"
+
+msgid "Emoji, Embeds, Heartbeat"
+msgstr "Emoji, Embeds, Heartbeat"
+
+msgid "Frontend"
+msgstr "Frontend"
+
+msgid "Lazyload, Preload, Delay JS"
+msgstr "Lazyload, Preload, Delay JS"
+
+msgid "Media"
+msgstr "Media"
+
+msgid "WebP, Resize, Dimensions"
+msgstr "WebP, Resize, Dimensions"
+
+msgid "Database"
+msgstr "Database"
+
+msgid "Cleaner, Revisions, Scheduler"
+msgstr "Cleaner, Revisions, Scheduler"
+
+msgid "Analytics"
+msgstr "Analytics"
+
+msgid "Configure"
+msgstr "Configure"
+
+msgid "1. Welcome"
+msgstr "1. Welcome"
+
+msgid "2. Server Check"
+msgstr "2. Server Check"
+
+msgid "3. Auto Optimize"
+msgstr "3. Auto Optimize"
+
+msgid "4. Finish"
+msgstr "4. Finish"
+
+msgid "Welcome to PLS Optimize! 🚀"
+msgstr "Welcome to PLS Optimize! 🚀"
+
+msgid "Our focused performance plugin helps your website run faster right away."
+msgstr "Our focused performance plugin helps your website run faster right away."
+
+msgid "It only takes 2 minutes to apply a recommended baseline configuration."
+msgstr "It only takes 2 minutes to apply a recommended baseline configuration."
+
+msgid "Start Now"
+msgstr "Start Now"
+
+msgid "Server Health Check 🏥"
+msgstr "Server Health Check 🏥"
+
+msgid "PHP Version:"
+msgstr "PHP Version:"
+
+msgid "Memory Limit:"
+msgstr "Memory Limit:"
+
+msgid "WebP Support:"
+msgstr "WebP Support:"
+
+msgid "Back"
+msgstr "Back"
+
+msgid "Continue"
+msgstr "Continue"
+
+msgid "Automatic Optimization Setup ⚡"
+msgstr "Automatic Optimization Setup ⚡"
+
+msgid "What type of website are you running?"
+msgstr "What type of website are you running?"
+
+msgid "📝 Blog / News"
+msgstr "📝 Blog / News"
+
+msgid "Optimizes caching, image compression, and lazy loading."
+msgstr "Optimizes caching, image compression, and lazy loading."
+
+msgid "🛒 WooCommerce Shop"
+msgstr "🛒 WooCommerce Shop"
+
+msgid "Optimizes cart fragments and redundant assets while preserving checkout stability."
+msgstr "Optimizes cart fragments and redundant assets while preserving checkout stability."
+
+msgid "The following modules will be enabled:"
+msgstr "The following modules will be enabled:"
+
+msgid "Apply Optimization"
+msgstr "Apply Optimization"
+
+msgid "All Set! 🎉"
+msgstr "All Set! 🎉"
+
+msgid "Your website now has a baseline performance optimization profile."
+msgstr "Your website now has a baseline performance optimization profile."
+
+msgid "Open the Dashboard Command Center to monitor and fine-tune performance."
+msgstr "Open the Dashboard Command Center to monitor and fine-tune performance."
+
+msgid "Go to Dashboard"
+msgstr "Go to Dashboard"
+
+msgid "Home/Unknown"
+msgstr "Home/Unknown"
+
+msgid "Invalid ID"
+msgstr "Invalid ID"
+
+msgid "Unknown"
+msgstr "Unknown"
+
+msgid "(File Missing)"
+msgstr "(File Missing)"
+
+msgid "Nonce invalid"
+msgstr "Nonce invalid"
+
+msgid "Original Skipped"
+msgstr "Original Skipped"
+
+msgid "Read-Only (Secure)"
+msgstr "Read-Only (Secure)"
+
+msgid "Missing (Re-activate plugin)"
+msgstr "Missing (Re-activate plugin)"
+
+msgid "Standard (File/None)"
+msgstr "Standard (File/None)"
+
+msgid "Vietnamese"
+msgstr "Vietnamese"
+
+msgid "English"
+msgstr "English"
+
+msgid "Mascot"
+msgstr "Mascot"
+
+msgid "PLS Optimize v%s"
+msgstr "PLS Optimize v%s"
+
+msgid "PLS Optimize Mascot"
+msgstr "PLS Optimize Mascot"
+
+msgid "PHP: %s"
+msgstr "PHP: %s"
+
+msgid "Memory: %s"
+msgstr "Memory: %s"
+
+msgid "Server: %s"
+msgstr "Server: %s"
+
+msgid "https://cdn.example.com"
+msgstr "https://cdn.example.com"
+
+msgid "JS"
+msgstr "JS"
+
+msgid "CSS"
+msgstr "CSS"

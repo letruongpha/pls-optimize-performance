@@ -1,0 +1,30 @@
+# Dependencies
+node_modules/
+vendor/
+
+# Build / cache artifacts
+*.log
+.DS_Store
+Thumbs.db
+
+# Plugin runtime-generated (should never be committed)
+cache/
+uploads/
+*.mo.bak
+
+# Editor
+.idea/
+.vscode/
+*.swp
+
+# Internal dev/agent workspace — never publish
+.claude/
+
+# Internal technical notes & planning docs — DO NOT publish to GitHub.
+# Only README.md is meant to be public. Keep these local-only.
+docs/
+DELIVERY_SUMMARY.md
+GIOI_THIEU.md
+USER_GUIDE.md
+PLS-Optimize-Performance-Guide.md
+PRODUCTION-CHECKLIST.txt
